@@ -1,6 +1,7 @@
-Hi, I’m Jonathon!
+Hello, I’m Jonathon!
 
-I’m a Computer Science student at Appalachian State University pursuing my bachelor’s degree with an expected graduation of December 2026 and participating in the Computer Science Accelerated Master’s Program.
+I have my Bachelors in Computer Science from Appalachian State University.
+I am currently pursuing my Masters in CS at App State as part of the Accelerated Masters Program.
 
 I’m interested in software development, particularly full-stack development, and enjoy building projects that solve practical problems.
 
